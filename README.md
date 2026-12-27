@@ -35,6 +35,52 @@ Measured on an Apple M5 Max (18 cores, 36 GB RAM), with TabICLv2 on the Apple GP
 | Robustness (`06_robustness.json`) | Adult log loss, as recorded -> 20 extra noise columns | TabICLv2 0.3052 -> 0.3073; XGBoost default 0.3463 -> 0.3972; linear 0.3265 -> 0.3296 |
 | Robustness (`06_robustness.json`) | Adult log loss with 20% extra missing values | TabICLv2 0.3216, linear 0.3369, XGBoost default 0.3722 |
 
+## Measured Result Snapshots
+
+All charts below were drawn by `python -m poc figures` from the saved measurements in `results/*.json`.
+
+### In-context prediction on six houses
+
+![Attention weights on six sold houses and three predictions for a new house](figures/in_context_houses.png)
+
+*For the new house, the from-scratch picture predicts 19.1, real TabICLv2 predicts 21.2 and default XGBoost predicts 20.0.*
+
+### Attention scaling (QASSMax)
+
+![Attention weight on the matching row and attention entropy against context size](figures/attention_scaling.png)
+
+*Standard softmax fades as the table grows: its weight on the matching row drops from 0.6423 at 10 rows to 0.0015 at 10,000 rows, while log(n) scaling keeps it at 0.9879.*
+
+### Cold start
+
+![Error against number of training rows on California and Adult](figures/cold_start.png)
+
+*With few rows, TabICLv2 starts ahead without tuning: on California with 50 training rows its RMSE is 0.7343, against 0.9812 for tuned XGBoost.*
+
+### Five public tables
+
+![Benchmark of TabICLv2, XGBoost, LightGBM and a linear model on five public tables](figures/benchmark.png)
+
+*TabICLv2 with default settings has the lowest error on breast cancer, wine and California housing; tuned XGBoost is slightly lower on Adult, and the linear model on diabetes.*
+
+### Time and memory scaling
+
+![Time and peak memory against training rows for TabICLv2 and XGBoost](figures/latency_scaling.png)
+
+*At 25,000 training rows, TabICLv2 takes about 22.10 s to fit and predict 1,000 rows, while default XGBoost takes about 0.175 s.*
+
+### Distribution shift
+
+![Predictions beyond the training range and California random versus north/south split](figures/shift_extrapolation.png)
+
+*Beyond the training range both TabICLv2 and XGBoost go flat, and on the north/south California split the linear model has the lowest RMSE (1.48, against 2.00 for TabICLv2 and 2.82 for XGBoost).*
+
+### Messy tables
+
+![Log loss under missing values, rescaled columns and useless columns](figures/robustness.png)
+
+*TabICLv2 keeps the lowest log loss in every condition; with 20 useless columns its log loss is 0.3073, against 0.3972 for default XGBoost.*
+
 ## Architecture and SOLID Design
 
 | Module | Responsibility |
@@ -114,6 +160,7 @@ tabicl-lab/
 │   ├── metrics.py
 │   ├── results.py
 │   └── __main__.py       # python -m poc
+├── figures/              # measured result charts (PNG)
 ├── results/              # measured outputs (JSON)
 ├── tests/
 ├── pyproject.toml
