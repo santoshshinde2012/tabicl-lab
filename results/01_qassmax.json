@@ -1,0 +1,148 @@
+{
+  "setup": {
+    "dimension": 16,
+    "match_logit": 3.0,
+    "repeats": 20,
+    "task": "one matching training row hidden among random rows"
+  },
+  "curve": [
+    {
+      "context_rows": 10,
+      "standard_weight_on_match": 0.6422586903090889,
+      "scaled_weight_on_match": 0.9652493442565181,
+      "standard_entropy": 0.5819032414192715,
+      "scaled_entropy": 0.0792187134605831
+    },
+    {
+      "context_rows": 30,
+      "standard_weight_on_match": 0.3505165988327426,
+      "scaled_weight_on_match": 0.9856495343264877,
+      "standard_entropy": 0.7851496197525967,
+      "scaled_entropy": 0.028547061161672375
+    },
+    {
+      "context_rows": 100,
+      "standard_weight_on_match": 0.13488415621696037,
+      "scaled_weight_on_match": 0.9915499513465924,
+      "standard_entropy": 0.9005188220541959,
+      "scaled_entropy": 0.013823230083591062
+    },
+    {
+      "context_rows": 300,
+      "standard_weight_on_match": 0.048990776330689594,
+      "scaled_weight_on_match": 0.9916839493334283,
+      "standard_entropy": 0.9407924886103138,
+      "scaled_entropy": 0.010439836868902283
+    },
+    {
+      "context_rows": 1000,
+      "standard_weight_on_match": 0.014991498242053808,
+      "scaled_weight_on_match": 0.9910770374058686,
+      "standard_entropy": 0.9580092393395272,
+      "scaled_entropy": 0.010049720992561214
+    },
+    {
+      "context_rows": 3000,
+      "standard_weight_on_match": 0.005047915786367388,
+      "scaled_weight_on_match": 0.9890341849282474,
+      "standard_entropy": 0.9656720401561698,
+      "scaled_entropy": 0.010528947280881933
+    },
+    {
+      "context_rows": 10000,
+      "standard_weight_on_match": 0.001518644529089052,
+      "scaled_weight_on_match": 0.9878589775995211,
+      "standard_entropy": 0.9707838602776284,
+      "scaled_entropy": 0.011019410097486654
+    }
+  ],
+  "houses": {
+    "features": [
+      [
+        50.0,
+        2.0,
+        30.0
+      ],
+      [
+        60.0,
+        2.0,
+        5.0
+      ],
+      [
+        70.0,
+        3.0,
+        20.0
+      ],
+      [
+        100.0,
+        4.0,
+        25.0
+      ],
+      [
+        110.0,
+        4.0,
+        2.0
+      ],
+      [
+        120.0,
+        5.0,
+        15.0
+      ]
+    ],
+    "prices": [
+      10.0,
+      12.0,
+      11.0,
+      20.0,
+      22.0,
+      21.0
+    ],
+    "new_house": [
+      105.0,
+      4.0,
+      10.0
+    ],
+    "weights": [
+      0.08599377074895506,
+      0.013471104413264141,
+      0.0665159879782303,
+      0.2546202606471603,
+      0.13154679596803726,
+      0.4478520802443529
+    ],
+    "prediction": 19.144595237580692,
+    "tabicl_prediction": 21.152246475219727,
+    "xgboost_prediction": 19.999998092651367,
+    "leave_one_out": {
+      "tabicl": [
+        11.341954231262207,
+        13.528218269348145,
+        12.341219902038574,
+        16.27039337158203,
+        20.525171279907227,
+        23.196935653686523
+      ],
+      "xgboost": [
+        12.000000953674316,
+        10.00000286102295,
+        12.000000953674316,
+        11.000000953674316,
+        19.999998092651367,
+        21.9999942779541
+      ],
+      "scratch": [
+        17.798971236588663,
+        11.074171745873624,
+        14.981459878538168,
+        20.7522506979129,
+        17.85178617004073,
+        20.190514547098775
+      ]
+    },
+    "leave_one_out_rmse": {
+      "tabicl": 2.1152925205900446,
+      "xgboost": 3.979111569541758,
+      "scratch": 3.9992073977168623
+    }
+  }
+}

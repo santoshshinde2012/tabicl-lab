@@ -1,0 +1,1168 @@
+{
+  "california": {
+    "task": "regression",
+    "metric": "rmse",
+    "test_rows": 2001,
+    "runs": [
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 0.9628305000078399,
+        "rmse": 0.7534715773959748
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.10388120799325407,
+        "rmse": 1.0766735906077733
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.0984500830236357,
+        "rmse": 0.9763802112628708
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.009143500006757677,
+        "rmse": 0.7659208631871326
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 0.9981113749963697,
+        "rmse": 0.6253499732992552
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.10590941598638892,
+        "rmse": 0.8389159734918316
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.8432838330045342,
+        "rmse": 0.7635551509553373
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.006670083006611094,
+        "rmse": 0.7091650219251974
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 0.9402268329868093,
+        "rmse": 0.5632869931292412
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.12477783299982548,
+        "rmse": 0.7553549510643166
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.9455218329967465,
+        "rmse": 0.7071639856855559
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.007851292000850663,
+        "rmse": 0.714178277490459
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 0.9668539160047658,
+        "rmse": 0.5104148771139125
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.14855366700794548,
+        "rmse": 0.6445509456930556
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 5.972863333998248,
+        "rmse": 0.6128612025519199
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.0073422910063527524,
+        "rmse": 0.7070493579868083
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.3724240419978742,
+        "rmse": 0.4750403848265676
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.12140470900340006,
+        "rmse": 0.5935766394732644
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 7.24766995900427,
+        "rmse": 0.5549790472941064
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.00539674999890849,
+        "rmse": 0.7075206000124749
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 0.8805395840026904,
+        "rmse": 0.4429483002583903
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.10670304199447855,
+        "rmse": 0.5513186520190178
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 6.10630187499919,
+        "rmse": 0.5167387483118402
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.0074475839792285115,
+        "rmse": 0.7036085549089117
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 0.8695660829835106,
+        "rmse": 0.6701906574404204
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.07314662501448765,
+        "rmse": 0.9897012127660058
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.9409795830142684,
+        "rmse": 0.891618226176527
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.0051380000077188015,
+        "rmse": 0.7213520399368986
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 0.9109756670077331,
+        "rmse": 0.6548148652859216
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.08458083399455063,
+        "rmse": 0.8729518487053696
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.7613085829943884,
+        "rmse": 0.8188559050946983
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.005448584008263424,
+        "rmse": 0.722892554941205
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 0.9075232500035781,
+        "rmse": 0.5906083772642554
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.10805116599658504,
+        "rmse": 0.7839882666270225
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.9979094169975724,
+        "rmse": 0.6859520502472898
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.006193958019139245,
+        "rmse": 0.697067883944885
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 0.9733998750161845,
+        "rmse": 0.5473839169977285
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.08727341698249802,
+        "rmse": 0.6967671657778192
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.962808500014944,
+        "rmse": 0.6881715577674837
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.008102416002657264,
+        "rmse": 0.6956332664390154
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.2980179580044933,
+        "rmse": 0.4973363282601515
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.12473641699762084,
+        "rmse": 0.6189672704727527
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.2533047089818865,
+        "rmse": 0.6064083169524171
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.0071004999917931855,
+        "rmse": 0.6966052523632338
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 0.8939967080077622,
+        "rmse": 0.48124539528083504
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.15017608299967833,
+        "rmse": 0.5916690326304717
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.5369864590174984,
+        "rmse": 0.5489081056093961
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.008835708984406665,
+        "rmse": 0.6949264924511805
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 0.7965033329965081,
+        "rmse": 0.7792510559255188
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.06725204200483859,
+        "rmse": 1.0699632599095061
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.4201695420197211,
+        "rmse": 1.0757371832667724
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.0053258749831002206,
+        "rmse": 0.8642513927584893
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 0.7692043749848381,
+        "rmse": 0.6632376377888883
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.11637820801115595,
+        "rmse": 0.9205118163563236
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.4705105829925742,
+        "rmse": 0.8788181828436045
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.01054616697365418,
+        "rmse": 0.8366925091535238
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 1.285387207986787,
+        "rmse": 0.565503029229838
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.10339804197428748,
+        "rmse": 0.7530754981010894
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 5.079666124976939,
+        "rmse": 0.6799329480596297
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.007127582997782156,
+        "rmse": 0.7415939621606036
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 1.161030999996001,
+        "rmse": 0.5227774657197215
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.08950433300924487,
+        "rmse": 0.6801658839947835
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.5947920830221847,
+        "rmse": 0.6474808816251989
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.0054402089735958725,
+        "rmse": 0.7406172092855094
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.3073029579827562,
+        "rmse": 0.49502287460951483
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.13589233299717307,
+        "rmse": 0.6225659009853706
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 7.68384766599047,
+        "rmse": 0.5835680836867249
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.0074874580022878945,
+        "rmse": 0.7332846243238229
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 0.8654889170138631,
+        "rmse": 0.47914755467232634
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.13120158298988827,
+        "rmse": 0.5778894261550678
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 8.111187125003198,
+        "rmse": 0.5460760982046856
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.005936959001701325,
+        "rmse": 0.7070955249544316
+      }
+    ]
+  },
+  "adult": {
+    "task": "binary",
+    "metric": "log_loss",
+    "test_rows": 2000,
+    "runs": [
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 1.1136862919956911,
+        "log_loss": 0.5023903250694275,
+        "accuracy": 0.789,
+        "auc": 0.7737616308356633
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.03234812500886619,
+        "log_loss": 0.6066848635673523,
+        "accuracy": 0.801,
+        "auc": 0.737688368409422
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.9789094580046367,
+        "log_loss": 0.6066848635673523,
+        "accuracy": 0.801,
+        "auc": 0.737688368409422
+      },
+      {
+        "seed": 0,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.04295537498546764,
+        "log_loss": 0.41176131898319335,
+        "accuracy": 0.8225,
+        "auc": 0.8315853623385341
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 1.6436938749975525,
+        "log_loss": 0.4104335904121399,
+        "accuracy": 0.8,
+        "auc": 0.8391605896022147
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.03336329199373722,
+        "log_loss": 0.5824688673019409,
+        "accuracy": 0.773,
+        "auc": 0.7971111467979943
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.0428762920200825,
+        "log_loss": 0.4145963490009308,
+        "accuracy": 0.7925,
+        "auc": 0.8315661463244568
+      },
+      {
+        "seed": 0,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.02435616700677201,
+        "log_loss": 0.4047300425829689,
+        "accuracy": 0.817,
+        "auc": 0.8538004471840991
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 1.427768624998862,
+        "log_loss": 0.37136340141296387,
+        "accuracy": 0.8235,
+        "auc": 0.8699885664716241
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.06454120800481178,
+        "log_loss": 0.5077948570251465,
+        "accuracy": 0.7985,
+        "auc": 0.844010574298032
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.9896649580041412,
+        "log_loss": 0.40540382266044617,
+        "accuracy": 0.805,
+        "auc": 0.8432721303284978
+      },
+      {
+        "seed": 0,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.02089949999935925,
+        "log_loss": 0.3810626444290864,
+        "accuracy": 0.821,
+        "auc": 0.8725882186617693
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 1.4615976249915548,
+        "log_loss": 0.34974905848503113,
+        "accuracy": 0.84,
+        "auc": 0.8866989495703161
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.06636999998590909,
+        "log_loss": 0.5475947260856628,
+        "accuracy": 0.809,
+        "auc": 0.8557069502950345
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.23260170899448,
+        "log_loss": 0.3638272285461426,
+        "accuracy": 0.832,
+        "auc": 0.8767512308543302
+      },
+      {
+        "seed": 0,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.02377616599551402,
+        "log_loss": 0.35688033039376194,
+        "accuracy": 0.831,
+        "auc": 0.8835509546927565
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.5462730000144802,
+        "log_loss": 0.34034064412117004,
+        "accuracy": 0.841,
+        "auc": 0.8929118986931738
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.09110941700055264,
+        "log_loss": 0.45750004053115845,
+        "accuracy": 0.8245,
+        "auc": 0.8687587415706894
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.617014624993317,
+        "log_loss": 0.3385305106639862,
+        "accuracy": 0.8465,
+        "auc": 0.8937972079131545
+      },
+      {
+        "seed": 0,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.02731129201129079,
+        "log_loss": 0.33974180828009876,
+        "accuracy": 0.841,
+        "auc": 0.8926099327576764
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 1.1010651660035364,
+        "log_loss": 0.32562026381492615,
+        "accuracy": 0.849,
+        "auc": 0.9010986069762367
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.08825900001102127,
+        "log_loss": 0.380767822265625,
+        "accuracy": 0.843,
+        "auc": 0.8907308810954226
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.8516272919951007,
+        "log_loss": 0.3392440378665924,
+        "accuracy": 0.84,
+        "auc": 0.8924390474896337
+      },
+      {
+        "seed": 0,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.03474791700136848,
+        "log_loss": 0.33413269579742005,
+        "accuracy": 0.8415,
+        "auc": 0.8963378394886344
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 1.1681355829932727,
+        "log_loss": 0.38487744331359863,
+        "accuracy": 0.8215,
+        "auc": 0.8644186675341324
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.02176704100565985,
+        "log_loss": 0.4242284893989563,
+        "accuracy": 0.823,
+        "auc": 0.858154246944997
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.7151050830143504,
+        "log_loss": 0.4066818356513977,
+        "accuracy": 0.8105,
+        "auc": 0.8533866165952243
+      },
+      {
+        "seed": 1,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.022052125015761703,
+        "log_loss": 0.37174722744693905,
+        "accuracy": 0.8315,
+        "auc": 0.8773277112766433
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 1.4427246669947635,
+        "log_loss": 0.3767501711845398,
+        "accuracy": 0.8095,
+        "auc": 0.8673285210943793
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.029267959005665034,
+        "log_loss": 0.5047004222869873,
+        "accuracy": 0.8095,
+        "auc": 0.8292307143278719
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.8894349159963895,
+        "log_loss": 0.4549621045589447,
+        "accuracy": 0.797,
+        "auc": 0.7955107273398585
+      },
+      {
+        "seed": 1,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.02701754099689424,
+        "log_loss": 0.41100073868167747,
+        "accuracy": 0.8135,
+        "auc": 0.853715347693186
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 1.405809332994977,
+        "log_loss": 0.3403834104537964,
+        "accuracy": 0.8515,
+        "auc": 0.8969115747660794
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.046506999991834164,
+        "log_loss": 0.4842569828033447,
+        "accuracy": 0.817,
+        "auc": 0.867950296407017
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.4586912090016995,
+        "log_loss": 0.3778549134731293,
+        "accuracy": 0.8315,
+        "auc": 0.8765103443921495
+      },
+      {
+        "seed": 1,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.025736834009876475,
+        "log_loss": 0.3537502551454053,
+        "accuracy": 0.8395,
+        "auc": 0.8911508882602507
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 1.4834192080015782,
+        "log_loss": 0.3286956548690796,
+        "accuracy": 0.8445,
+        "auc": 0.9026118680848086
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.09350095898844302,
+        "log_loss": 0.4900457262992859,
+        "accuracy": 0.812,
+        "auc": 0.8672646964761948
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.9398015000042506,
+        "log_loss": 0.35159167647361755,
+        "accuracy": 0.834,
+        "auc": 0.8886582967199637
+      },
+      {
+        "seed": 1,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.02033591701183468,
+        "log_loss": 0.33870234699789104,
+        "accuracy": 0.8355,
+        "auc": 0.8965560785056528
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.4835305000015069,
+        "log_loss": 0.3113865256309509,
+        "accuracy": 0.8565,
+        "auc": 0.9104849435666844
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.10381641599815339,
+        "log_loss": 0.4012300968170166,
+        "accuracy": 0.8385,
+        "auc": 0.8952960570111687
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.7682053339958657,
+        "log_loss": 0.32669559121131897,
+        "accuracy": 0.844,
+        "auc": 0.9043179756203684
+      },
+      {
+        "seed": 1,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.02277416700962931,
+        "log_loss": 0.3285921004472323,
+        "accuracy": 0.8515,
+        "auc": 0.9029097163030035
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 1.1509742079942953,
+        "log_loss": 0.30029770731925964,
+        "accuracy": 0.86,
+        "auc": 0.9161337654191355
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.13240912501350977,
+        "log_loss": 0.3464195430278778,
+        "accuracy": 0.8555,
+        "auc": 0.9099716014763388
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.9482320419920143,
+        "log_loss": 0.30541467666625977,
+        "accuracy": 0.8565,
+        "auc": 0.9150377663305237
+      },
+      {
+        "seed": 1,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.03022958300425671,
+        "log_loss": 0.3250663781594587,
+        "accuracy": 0.8525,
+        "auc": 0.9045787643828433
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "TabICLv2",
+        "seconds": 1.1117449590237811,
+        "log_loss": 0.410483181476593,
+        "accuracy": 0.8045,
+        "auc": 0.8496841024542968
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "XGBoost (default)",
+        "seconds": 0.031484791019465774,
+        "log_loss": 0.4771765172481537,
+        "accuracy": 0.8075,
+        "auc": 0.8223143218325489
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.4855211249960121,
+        "log_loss": 0.404317706823349,
+        "accuracy": 0.8085,
+        "auc": 0.8594801519163171
+      },
+      {
+        "seed": 2,
+        "rows": 50,
+        "model": "Linear model",
+        "seconds": 0.015877541998634115,
+        "log_loss": 0.4119772672065718,
+        "accuracy": 0.8025,
+        "auc": 0.8453783427285916
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "TabICLv2",
+        "seconds": 1.2840847079933155,
+        "log_loss": 0.3882227838039398,
+        "accuracy": 0.816,
+        "auc": 0.8613646938683072
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "XGBoost (default)",
+        "seconds": 0.05127354201977141,
+        "log_loss": 0.4961819350719452,
+        "accuracy": 0.8085,
+        "auc": 0.8349872831163984
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.542903708992526,
+        "log_loss": 0.39648646116256714,
+        "accuracy": 0.814,
+        "auc": 0.8558345995314038
+      },
+      {
+        "seed": 2,
+        "rows": 100,
+        "model": "Linear model",
+        "seconds": 0.021931541996309534,
+        "log_loss": 0.3848329461605433,
+        "accuracy": 0.819,
+        "auc": 0.8621031378378415
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "TabICLv2",
+        "seconds": 1.3500059170182794,
+        "log_loss": 0.34829768538475037,
+        "accuracy": 0.8325,
+        "auc": 0.8881696609334315
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "XGBoost (default)",
+        "seconds": 0.05009295800118707,
+        "log_loss": 0.4699106514453888,
+        "accuracy": 0.825,
+        "auc": 0.8648812244444171
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.8521407090011053,
+        "log_loss": 0.3466029763221741,
+        "accuracy": 0.839,
+        "auc": 0.8905929375657976
+      },
+      {
+        "seed": 2,
+        "rows": 250,
+        "model": "Linear model",
+        "seconds": 0.030098166986135766,
+        "log_loss": 0.350694655248941,
+        "accuracy": 0.8415,
+        "auc": 0.8845158731139138
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "TabICLv2",
+        "seconds": 1.316897374985274,
+        "log_loss": 0.34422820806503296,
+        "accuracy": 0.838,
+        "auc": 0.8933772007483265
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "XGBoost (default)",
+        "seconds": 0.09325954201631248,
+        "log_loss": 0.5166578888893127,
+        "accuracy": 0.8265,
+        "auc": 0.8622898076888762
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.954694375017425,
+        "log_loss": 0.34674444794654846,
+        "accuracy": 0.834,
+        "auc": 0.8907123513675624
+      },
+      {
+        "seed": 2,
+        "rows": 500,
+        "model": "Linear model",
+        "seconds": 0.017603957996470854,
+        "log_loss": 0.35120167888294634,
+        "accuracy": 0.84,
+        "auc": 0.8880886791598209
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "TabICLv2",
+        "seconds": 1.429054542008089,
+        "log_loss": 0.3371407389640808,
+        "accuracy": 0.839,
+        "auc": 0.8978298257244779
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "XGBoost (default)",
+        "seconds": 0.08527091701398604,
+        "log_loss": 0.44791314005851746,
+        "accuracy": 0.8345,
+        "auc": 0.8807625737929256
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.2620825409831014,
+        "log_loss": 0.3307332396507263,
+        "accuracy": 0.841,
+        "auc": 0.9000671187920264
+      },
+      {
+        "seed": 2,
+        "rows": 1000,
+        "model": "Linear model",
+        "seconds": 0.025472792010987177,
+        "log_loss": 0.3395091441692815,
+        "accuracy": 0.8465,
+        "auc": 0.8925069898251203
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "TabICLv2",
+        "seconds": 1.2689791250159033,
+        "log_loss": 0.3289630711078644,
+        "accuracy": 0.8475,
+        "auc": 0.9030531501223649
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "XGBoost (default)",
+        "seconds": 0.11508745900937356,
+        "log_loss": 0.4056682884693146,
+        "accuracy": 0.83,
+        "auc": 0.8849571551514703
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "XGBoost (tuned)",
+        "seconds": 4.05086575000314,
+        "log_loss": 0.3224814534187317,
+        "accuracy": 0.847,
+        "auc": 0.9033763909305903
+      },
+      {
+        "seed": 2,
+        "rows": 2000,
+        "model": "Linear model",
+        "seconds": 0.03436141600832343,
+        "log_loss": 0.33953288578431345,
+        "accuracy": 0.8375,
+        "auc": 0.8942034893536419
+      }
+    ]
+  }
+}

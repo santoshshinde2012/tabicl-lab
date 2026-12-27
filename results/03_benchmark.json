@@ -1,0 +1,577 @@
+{
+  "breast_cancer": {
+    "task": "binary",
+    "metric": "log_loss",
+    "rows": 569,
+    "features": 30,
+    "missing_cells": 0,
+    "categorical_features": 0,
+    "runs": [
+      {
+        "seed": 0,
+        "model": "TabICLv2",
+        "seconds": 0.7984111249970738,
+        "log_loss": 0.08176551014184952,
+        "accuracy": 0.958041958041958,
+        "auc": 0.9951781970649896
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (default)",
+        "seconds": 0.0513142499839887,
+        "log_loss": 0.1699019968509674,
+        "accuracy": 0.951048951048951,
+        "auc": 0.9840670859538784
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (tuned)",
+        "seconds": 1.0383558339963201,
+        "log_loss": 0.16123241186141968,
+        "accuracy": 0.951048951048951,
+        "auc": 0.9819706498951782
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM (default)",
+        "seconds": 2.5699164580146316,
+        "log_loss": 0.2026540777903699,
+        "accuracy": 0.9440559440559441,
+        "auc": 0.9855345911949686
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "seconds": 0.011904125014552847,
+        "log_loss": 0.08579515101960655,
+        "accuracy": 0.958041958041958,
+        "auc": 0.9951781970649896
+      },
+      {
+        "seed": 1,
+        "model": "TabICLv2",
+        "seconds": 0.9000312089920044,
+        "log_loss": 0.06852589547634125,
+        "accuracy": 0.9790209790209791,
+        "auc": 0.9974842767295597
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (default)",
+        "seconds": 0.045675708999624476,
+        "log_loss": 0.16264629364013672,
+        "accuracy": 0.951048951048951,
+        "auc": 0.9880503144654088
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.405438249988947,
+        "log_loss": 0.12165997922420502,
+        "accuracy": 0.951048951048951,
+        "auc": 0.9922431865828092
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM (default)",
+        "seconds": 1.8018670419987757,
+        "log_loss": 0.21641995605054162,
+        "accuracy": 0.958041958041958,
+        "auc": 0.9893081761006289
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "seconds": 0.008287166012451053,
+        "log_loss": 0.07627942698730664,
+        "accuracy": 0.965034965034965,
+        "auc": 0.9958071278825996
+      },
+      {
+        "seed": 2,
+        "model": "TabICLv2",
+        "seconds": 0.8259002910053823,
+        "log_loss": 0.10513641685247421,
+        "accuracy": 0.9790209790209791,
+        "auc": 0.9941299790356395
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (default)",
+        "seconds": 0.041829500027233735,
+        "log_loss": 0.11719454079866409,
+        "accuracy": 0.965034965034965,
+        "auc": 0.9911949685534591
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (tuned)",
+        "seconds": 4.318845290981699,
+        "log_loss": 0.11339710652828217,
+        "accuracy": 0.965034965034965,
+        "auc": 0.9916142557651992
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM (default)",
+        "seconds": 1.790896332997363,
+        "log_loss": 0.19615192482549174,
+        "accuracy": 0.951048951048951,
+        "auc": 0.9876310272536688
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "seconds": 0.011647542007267475,
+        "log_loss": 0.10343052254169584,
+        "accuracy": 0.972027972027972,
+        "auc": 0.9911949685534591
+      }
+    ]
+  },
+  "wine": {
+    "task": "multiclass",
+    "metric": "log_loss",
+    "rows": 178,
+    "features": 13,
+    "missing_cells": 0,
+    "categorical_features": 0,
+    "runs": [
+      {
+        "seed": 0,
+        "model": "TabICLv2",
+        "seconds": 0.7359416669933125,
+        "log_loss": 0.005821226630359888,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (default)",
+        "seconds": 0.06414891697932035,
+        "log_loss": 0.07768749445676804,
+        "accuracy": 0.9777777777777777
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.2965379169909284,
+        "log_loss": 0.03614466264843941,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM (default)",
+        "seconds": 2.101513916015392,
+        "log_loss": 0.0016401448727494054,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "seconds": 0.009615249990019947,
+        "log_loss": 0.033020146719070116,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "TabICLv2",
+        "seconds": 0.5456443749717437,
+        "log_loss": 0.02079177461564541,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (default)",
+        "seconds": 0.06541358301183209,
+        "log_loss": 0.07475662976503372,
+        "accuracy": 0.9777777777777777
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (tuned)",
+        "seconds": 2.508908874995541,
+        "log_loss": 0.05291316285729408,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM (default)",
+        "seconds": 1.5336805000260938,
+        "log_loss": 0.010618894861830621,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "seconds": 0.00882316700881347,
+        "log_loss": 0.0837321754262578,
+        "accuracy": 0.9777777777777777
+      },
+      {
+        "seed": 2,
+        "model": "TabICLv2",
+        "seconds": 0.5298515409813263,
+        "log_loss": 0.016636265441775322,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (default)",
+        "seconds": 0.05119891700451262,
+        "log_loss": 0.06490088254213333,
+        "accuracy": 0.9777777777777777
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (tuned)",
+        "seconds": 8.946897499990882,
+        "log_loss": 0.050138577818870544,
+        "accuracy": 1.0
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM (default)",
+        "seconds": 1.4815481660189107,
+        "log_loss": 0.02984136941332715,
+        "accuracy": 0.9777777777777777
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "seconds": 0.009074542002053931,
+        "log_loss": 0.06948784812489496,
+        "accuracy": 0.9777777777777777
+      }
+    ]
+  },
+  "adult": {
+    "task": "binary",
+    "metric": "log_loss",
+    "rows": 6000,
+    "features": 14,
+    "missing_cells": 798,
+    "categorical_features": 8,
+    "runs": [
+      {
+        "seed": 0,
+        "model": "TabICLv2",
+        "seconds": 2.4665235000138637,
+        "log_loss": 0.297800749540329,
+        "accuracy": 0.8693333333333333,
+        "auc": 0.9172328432030741
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (default)",
+        "seconds": 0.14255266598775052,
+        "log_loss": 0.3230043053627014,
+        "accuracy": 0.866,
+        "auc": 0.9079022213325066
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (tuned)",
+        "seconds": 5.730000540992478,
+        "log_loss": 0.3089034855365753,
+        "accuracy": 0.878,
+        "auc": 0.9095806102744257
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM (default)",
+        "seconds": 2.0982239580189344,
+        "log_loss": 0.31280155921002983,
+        "accuracy": 0.866,
+        "auc": 0.9117130797155405
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "seconds": 0.036231208010576665,
+        "log_loss": 0.3203649996366523,
+        "accuracy": 0.8593333333333333,
+        "auc": 0.9053925721218985
+      },
+      {
+        "seed": 1,
+        "model": "TabICLv2",
+        "seconds": 2.5257779999810737,
+        "log_loss": 0.3090082108974457,
+        "accuracy": 0.8566666666666667,
+        "auc": 0.9114738330009106
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (default)",
+        "seconds": 0.13898320798762143,
+        "log_loss": 0.32773149013519287,
+        "accuracy": 0.8513333333333334,
+        "auc": 0.9060712515776855
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.8492484589805827,
+        "log_loss": 0.30817437171936035,
+        "accuracy": 0.8586666666666667,
+        "auc": 0.9102861439532834
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM (default)",
+        "seconds": 2.1274388750025537,
+        "log_loss": 0.314750681513756,
+        "accuracy": 0.8566666666666667,
+        "auc": 0.9078204380167914
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "seconds": 0.05378287498024292,
+        "log_loss": 0.3418156793406872,
+        "accuracy": 0.8393333333333334,
+        "auc": 0.8892898034515001
+      },
+      {
+        "seed": 2,
+        "model": "TabICLv2",
+        "seconds": 2.143418749998091,
+        "log_loss": 0.3129872977733612,
+        "accuracy": 0.856,
+        "auc": 0.9095891547999483
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (default)",
+        "seconds": 0.3510370420117397,
+        "log_loss": 0.3259779214859009,
+        "accuracy": 0.852,
+        "auc": 0.9089910380133736
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (tuned)",
+        "seconds": 4.444878000009339,
+        "log_loss": 0.30055132508277893,
+        "accuracy": 0.8713333333333333,
+        "auc": 0.9168361330895296
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM (default)",
+        "seconds": 1.501192583993543,
+        "log_loss": 0.32543597213486614,
+        "accuracy": 0.854,
+        "auc": 0.9031172870399078
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "seconds": 0.030770500015933067,
+        "log_loss": 0.3306676536717635,
+        "accuracy": 0.8473333333333334,
+        "auc": 0.9004050105097664
+      }
+    ]
+  },
+  "california": {
+    "task": "regression",
+    "metric": "rmse",
+    "rows": 6000,
+    "features": 8,
+    "missing_cells": 0,
+    "categorical_features": 0,
+    "runs": [
+      {
+        "seed": 0,
+        "model": "TabICLv2",
+        "seconds": 1.11359129199991,
+        "rmse": 0.4228520672161732
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (default)",
+        "seconds": 0.0967352919979021,
+        "rmse": 0.5093956503775795
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (tuned)",
+        "seconds": 3.9743010420061182,
+        "rmse": 0.48674803603502453
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM (default)",
+        "seconds": 1.278745165996952,
+        "rmse": 0.49248755525657917
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "seconds": 0.0064355829963460565,
+        "rmse": 0.6677224400906325
+      },
+      {
+        "seed": 1,
+        "model": "TabICLv2",
+        "seconds": 1.0192747090186458,
+        "rmse": 0.4422436747964528
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (default)",
+        "seconds": 0.09673979200306349,
+        "rmse": 0.5243796887217632
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (tuned)",
+        "seconds": 4.597415416996228,
+        "rmse": 0.49940234804730715
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM (default)",
+        "seconds": 1.437078749993816,
+        "rmse": 0.5102957807540635
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "seconds": 0.007954500004416332,
+        "rmse": 0.7002288849746443
+      },
+      {
+        "seed": 2,
+        "model": "TabICLv2",
+        "seconds": 1.1551960420038085,
+        "rmse": 0.42988429191734506
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (default)",
+        "seconds": 0.1544700410158839,
+        "rmse": 0.5285576360286538
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (tuned)",
+        "seconds": 7.559295374987414,
+        "rmse": 0.5012455315652805
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM (default)",
+        "seconds": 1.250694874994224,
+        "rmse": 0.5050328924950348
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "seconds": 0.0068667089799419045,
+        "rmse": 0.6933895747099266
+      }
+    ]
+  },
+  "diabetes": {
+    "task": "regression",
+    "metric": "rmse",
+    "rows": 442,
+    "features": 10,
+    "missing_cells": 0,
+    "categorical_features": 0,
+    "runs": [
+      {
+        "seed": 0,
+        "model": "TabICLv2",
+        "seconds": 0.42224616699968465,
+        "rmse": 56.48232461931964
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (default)",
+        "seconds": 0.05774095800006762,
+        "rmse": 68.71065628454646
+      },
+      {
+        "seed": 0,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.6339099169999827,
+        "rmse": 60.541480603068536
+      },
+      {
+        "seed": 0,
+        "model": "LightGBM (default)",
+        "seconds": 0.9643780829792377,
+        "rmse": 62.73530232921284
+      },
+      {
+        "seed": 0,
+        "model": "Linear model",
+        "seconds": 0.009358209004858509,
+        "rmse": 56.45658001915508
+      },
+      {
+        "seed": 1,
+        "model": "TabICLv2",
+        "seconds": 0.46811279098619707,
+        "rmse": 54.502732793633214
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (default)",
+        "seconds": 0.0654299580201041,
+        "rmse": 68.66276455042235
+      },
+      {
+        "seed": 1,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.8926582080021035,
+        "rmse": 57.972690231077294
+      },
+      {
+        "seed": 1,
+        "model": "LightGBM (default)",
+        "seconds": 1.047085291997064,
+        "rmse": 61.370334557294825
+      },
+      {
+        "seed": 1,
+        "model": "Linear model",
+        "seconds": 0.004992874979507178,
+        "rmse": 53.98084109507681
+      },
+      {
+        "seed": 2,
+        "model": "TabICLv2",
+        "seconds": 0.39833500000531785,
+        "rmse": 55.17566356324551
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (default)",
+        "seconds": 0.06390162499155849,
+        "rmse": 65.62258003006183
+      },
+      {
+        "seed": 2,
+        "model": "XGBoost (tuned)",
+        "seconds": 0.5959712920011953,
+        "rmse": 57.52488915905936
+      },
+      {
+        "seed": 2,
+        "model": "LightGBM (default)",
+        "seconds": 1.0553646670014132,
+        "rmse": 62.155511790906004
+      },
+      {
+        "seed": 2,
+        "model": "Linear model",
+        "seconds": 0.006139500008430332,
+        "rmse": 54.088970012145914
+      }
+    ]
+  }
+}
