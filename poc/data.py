@@ -1,4 +1,4 @@
-"""Public datasets, reused from the XGBoost project when present and checked by SHA-256."""
+"""Public datasets, downloaded once into data/ and checked by SHA-256."""
 
 import hashlib
 import urllib.request
@@ -25,15 +25,10 @@ class RemoteFile:
     url: str
     sha256: str
 
-    def fetch(self, folders: tuple[Path, ...]) -> Path:
-        for folder in folders:
-            path = folder / self.name
-            if path.exists():
-                break
-        else:
-            folder = folders[0]
+    def fetch(self, folder: Path) -> Path:
+        path = folder / self.name
+        if not path.exists():
             folder.mkdir(parents=True, exist_ok=True)
-            path = folder / self.name
             partial = path.with_name(path.name + ".part")
             urllib.request.urlretrieve(self.url, partial)
             partial.rename(path)
@@ -77,10 +72,10 @@ class DataSource(Protocol):
 
 
 class PublicData:
-    """The real datasets. Looks in data/ here, then in the XGBoost project's data/."""
+    """The real datasets, cached in one folder."""
 
     def __init__(self, folder: Path) -> None:
-        self._folders = (folder, folder.parent.parent / "xgboost" / "data")
+        self._folder = folder
 
     def california(self) -> Dataset:
         """20,640 California districts, 8 numeric features. Target in $100,000s."""
@@ -94,7 +89,7 @@ class PublicData:
             "households",
             "income",
         ]
-        with np.load(CALIFORNIA.fetch(self._folders)) as d:
+        with np.load(CALIFORNIA.fetch(self._folder)) as d:
             return Dataset(
                 pd.DataFrame(d["x"], columns=names), pd.Series(d["y"] / 1e5, name="value")
             )
@@ -121,7 +116,7 @@ class PublicData:
         X = pd.concat(
             [
                 pd.read_csv(
-                    f.fetch(self._folders), names=names, skipinitialspace=True, na_values="?"
+                    f.fetch(self._folder), names=names, skipinitialspace=True, na_values="?"
                 )
                 for f in ADULT
             ],

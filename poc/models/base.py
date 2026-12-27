@@ -12,13 +12,6 @@ from ..metrics import accuracy, auc, logloss, rmse
 Task = Literal["regression", "binary", "multiclass"]
 
 
-def task_of(y: pd.Series) -> Task:
-    classes = y.nunique()
-    if not pd.api.types.is_integer_dtype(y) or classes > 20:
-        return "regression"
-    return "binary" if classes == 2 else "multiclass"
-
-
 def score(task: Task, y: pd.Series, prediction: np.ndarray) -> dict[str, float]:
     """Main score first. For regression and log loss lower is better; for AUC higher is better."""
     if task == "regression":
